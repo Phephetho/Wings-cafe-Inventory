@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Cappuccino",
+    "description": "Hot coffee drink",
+    "category": "Beverage",
+    "price": 25,
+    "quantity": 15
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Cake",
+    "description": "Rich chocolate dessert",
+    "category": "Dessert",
+    "price": 45,
+    "quantity": 8
+  },
+  {
+    "id": 3,
+    "name": "Chicken Sandwich",
+    "description": "Grilled chicken with veggies",
+    "category": "Food",
+    "price": 65,
+    "quantity": 3
+  },
+  {
+    "id": 1758149158242,
+    "name": "Coffee",
+    "description": "Hot",
+    "category": "Beverage",
+    "price": 6,
+    "quantity": 4
+  },
+  {
+    "id": 1758151664215,
+    "name": "Tomato",
+    "description": "Fresh",
+    "category": "Food",
+    "price": 3,
+    "quantity": 2
+  },
+  {
+    "id": 1758151770692,
+    "name": "Onion",
+    "description": "Fresh",
+    "category": "Food",
+    "price": 4,
+    "quantity": 5
+  }
+]

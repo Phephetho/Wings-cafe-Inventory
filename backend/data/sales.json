@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1758149636198,
+    "productId": 1758149158242,
+    "productName": "Coffee",
+    "quantity": 16,
+    "price": 6,
+    "total": 96,
+    "date": "2025-09-17T22:53:56.191Z"
+  },
+  {
+    "id": 1758151897229,
+    "productId": 1758151664215,
+    "productName": "Tomato",
+    "quantity": 58,
+    "price": 3,
+    "total": 174,
+    "date": "2025-09-17T23:31:37.223Z"
+  },
+  {
+    "id": 1758152174019,
+    "productId": 1758151770692,
+    "productName": "Onion",
+    "quantity": 35,
+    "price": 4,
+    "total": 140,
+    "date": "2025-09-17T23:36:14.013Z"
+  }
+]
